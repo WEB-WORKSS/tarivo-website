@@ -1,0 +1,47 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Renders src/assets/img/og-image.png (1200x630) with a headless browser. See README. Figures match the demo's fictional sample business at its starting state. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@700&family=Source+Sans+3:wght@500;600;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+  html,body{margin:0;width:1200px;height:630px;overflow:hidden}
+  body{background:#f3f6f5;font-family:"Source Sans 3",sans-serif;color:#10232a;position:relative}
+  .slab{position:absolute;right:0;top:0;width:540px;height:630px;background:#0b2529;border-radius:48px 0 0 48px;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:22px 22px}
+  .wrap{position:absolute;left:72px;top:56px;width:580px}
+  .brand{display:flex;align-items:center;gap:14px;font:700 40px/1 "Sora",sans-serif;letter-spacing:-.03em}
+  .brand b{color:#0f6e6a;font-weight:700}
+  h1{font:700 60px/1.06 "Sora",sans-serif;letter-spacing:-.035em;margin:42px 0 24px}
+  h1 em{color:#0f6e6a;font-style:normal}
+  p{font-size:24px;line-height:1.4;color:#33464d;margin:0}
+  .pill{position:absolute;left:72px;bottom:54px;background:#fff;border:1px solid #d6e0dd;border-radius:10px;padding:12px 22px;font-weight:700;font-size:19px;display:flex;align-items:center;gap:12px}
+  .pill i{width:12px;height:12px;border-radius:50%;background:#f2b705;box-shadow:0 0 0 5px #fdf1c7}
+  .card{position:absolute;right:56px;top:58px;width:440px;background:#fff;border-radius:18px;padding:20px 22px;box-shadow:0 30px 60px -24px rgba(0,0,0,.6)}
+  .t{display:flex;justify-content:space-between;align-items:center;font-size:15px;color:#5a6e76;margin-bottom:14px}
+  .tag{background:#0b2529;color:#ffd34d;border-radius:6px;padding:5px 9px;font:500 12px "JetBrains Mono",monospace;letter-spacing:.06em}
+  .counts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+  .counts div{background:#f3f6f5;border-radius:8px;padding:10px}
+  .counts b{display:block;font:500 19px/1 "JetBrains Mono",monospace;margin-bottom:5px}
+  .counts span{font-size:13px;color:#5a6e76}
+  .c-r b{color:#b42318}.c-g b{color:#8a5a00}
+  .r{display:grid;grid-template-columns:1fr auto auto;gap:12px;align-items:center;padding:8px 10px;border-radius:8px;background:#f3f6f5;margin-top:6px}
+  .r b{display:block;font-size:16px}.r small{color:#5a6e76;font-size:13px}
+  .r .n{font:500 13px "JetBrains Mono",monospace;color:#33464d}
+  .v{font:500 11px "JetBrains Mono",monospace;letter-spacing:.05em;padding:4px 8px;border-radius:6px}
+  .un{background:#fde2df;color:#7d1a12}.rv{background:#f9eed3;color:#5a3d06}
+</style></head>
+<body>
+  <div class="slab"></div>
+  <div class="wrap">
+    <div class="brand"><svg width="50" height="50" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#0b2529"/><path d="M7.5 5.5h11.5l4 4v17h-15.5z" fill="none" stroke="#9fd8d1" stroke-width="1.8" stroke-linejoin="round"/><path d="M11 12.5h8.5M11 16.5h5.5" stroke="#9fd8d1" stroke-width="1.8" stroke-linecap="round"/><path d="M23.6 14.2l-6 8.4h4l-1.6 6 6.4-8.8h-4.1z" fill="#f2b705" stroke="#0b2529" stroke-width="1.1" stroke-linejoin="round"/></svg><span>Tari<b>vo</b></span></div>
+    <h1>Every electricity bill, <em>checked against the rules.</em></h1>
+    <p>Bill audits and DisCo disputes for Nigerian businesses with many sites. No hardware.</p>
+  </div>
+  <div class="pill"><i></i>In development &middot; pilot partners wanted</div>
+  <div class="card">
+    <div class="t"><span>Northgate Pharmacies &middot; Nov 2026 bills</span><span class="tag">DEMO DATA</span></div>
+    <div class="counts"><div><b>₦4.94m</b><span>billed, 10 sites</span></div><div class="c-r"><b>₦834,738</b><span>flagged to claim</span></div><div class="c-g"><b>6</b><span>to decide</span></div></div>
+    <div class="r"><div><b>Allen Avenue</b><small>Band A &middot; long run under 20 h a day</small></div><span class="n">₦461,100</span><span class="v un">CLAIM</span></div>
+    <div class="r"><div><b>Garki</b><small>Compensation order not credited</small></div><span class="n">₦239,200</span><span class="v un">CLAIM</span></div>
+    <div class="r"><div><b>Lekki Phase 1</b><small>Billed above the Band A rate</small></div><span class="n">₦74,648</span><span class="v un">CLAIM</span></div>
+    <div class="r"><div><b>Wuse 2</b><small>Usage up 63% on October</small></div><span class="n">&ndash;</span><span class="v rv">REVIEW</span></div>
+  </div>
+</body></html>
